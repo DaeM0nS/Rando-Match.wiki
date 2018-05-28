@@ -1,6 +1,6 @@
 There is only two commands for players:
 
-Node : randomatch.command
+Node : randomatch.command.randomatch
 
 (Alias : /rm)
 - /randomatch join : 
@@ -9,8 +9,13 @@ Node : randomatch.command
     The player who execute this command will leave the waiting queue if he is in.
 
 For the staff : 
+
+Node : randomatch.admin
+
 - /randomatch queue : 
     Send to the user the list of players in the Waiting queue.
+- /randomatch timer: 
+    Send to the user the state of the timer boolean.
 - /randomatch ib : 
     Send to the user the list of players already in a Rando’Match.
 - /randomatch reset :
