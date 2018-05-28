@@ -1,4 +1,7 @@
 There is only two commands for players:
+
+Node : randomatch.command
+
 (Alias : /rm)
 - /randomatch join : 
     The player who execute this command will join the waiting queue if he isn’t already in battle/in the waiting queue.
@@ -10,5 +13,5 @@ For the staff :
     Send to the user the list of players in the Waiting queue.
 - /randomatch ib : 
     Send to the user the list of players already in a Rando’Match.
-- /randomatch reset : 
-    Clear the waiting queue (list), the inBattle (list) and the timer/to check the waiting queue size.
+- /randomatch reset :
+    Clear the waiting queue (list), the inBattle (list) and the timer/to check the waiting queue  
