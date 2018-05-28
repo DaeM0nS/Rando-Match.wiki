@@ -1,5 +1,7 @@
 This is the main wiki of my Rando’Match Sidemod!
 
+To use it, the only thing that you need is a mysql db to store player's pokemon during the battle and.. a sponge server (Obvious .-. )
+
 I’ll divide it in some categories/pages to make it better ;)
 
 1. [Config](https://github.com/DaeM0nS/Rando-Match/wiki/Config)
