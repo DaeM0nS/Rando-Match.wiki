@@ -1,0 +1,8 @@
+Config.
+
+To configure/use this sidemod, you need to 
+- add your MySQL dB id’s
+- select the provider that you want to use. (Soon)
+- select if you want to use random sets or not (Soon)
+- select if you want to use local presets (SOON tm)
+- select if you want to download presets for pokemons sets (Soon)
