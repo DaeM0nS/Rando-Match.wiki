@@ -4,4 +4,4 @@ There is two types of battle:
     
 
 - /randomatchbet (Alias: /rmb) 
-    There is a way to bet a pokemon. The betted pokemon of the looser will be gived to the winner. (Soon tm)
+    There is a way to bet a pokemon. The betted pokemon of the looser will be gived to the winner.
