@@ -1,4 +1,4 @@
-There is only two commands for players:
+There is some basic commands for players:
 
 Node : randomatch.command.randomatch
 
