@@ -7,7 +7,7 @@ I’ll divide it in some categories/pages to make it better ;)
 1. [Config](https://github.com/DaeM0nS/Rando-Match/wiki/Config)
 2. [Command](https://github.com/DaeM0nS/Rando-Match/wiki/Command)
 3. [Provider](https://github.com/DaeM0nS/Rando-Match/wiki/Provider) (Soooooooon Tm)
-4. [Modes](https://github.com/DaeM0nS/Rando-Match/wiki/Modes)  (Soooooooooooon Tm)
+4. [Modes](https://github.com/DaeM0nS/Rando-Match/wiki/Modes)
 
 I hope it’ll enjoy you/your players to use it ! ;D 
 
