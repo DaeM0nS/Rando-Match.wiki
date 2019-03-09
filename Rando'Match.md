@@ -1,6 +1,6 @@
 This is the main wiki of my Rando’Match Sidemod!
 
-To use it, the only thing that you need is a mysql db to store player's pokemon during the battle, lp to disable pgift command during battle and.. a sponge server (Obvious .-. )
+To use it, the only thing that you need is a mysql db to store player's pokemon during the battle, some configs and.. a sponge server (Obvious .-. )
 
 I’ll divide it in some categories/pages to make it better ;)
 
